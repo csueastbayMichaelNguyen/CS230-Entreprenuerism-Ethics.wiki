@@ -55,6 +55,6 @@ Case Study of Competitor:
 - Being based in Silicon Valley, our greatest competitor is Tesla. From Tesla’s history, it is evident that their company is continually achieving higher efficiency in battery life, software, and innovation. By taking some of the frameworks from Tesla’s open-source projects, we hope to refine it and find our place in the market.
 
 ### Slogan
-***"The driving force in achieving sutstainable energy"***
+***"The driving force in achieving sustainable energy"***
 
 --- 
