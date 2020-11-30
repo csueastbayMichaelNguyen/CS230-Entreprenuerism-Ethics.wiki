@@ -32,7 +32,7 @@ The world is beginning to prioritize solutions for climate change. With the exec
 Michael is a Freshman Computer Science student attending Cal State East Bay. He has been involved in programming courses since high school and is eager to learn about the world of technology. One of Michael’s favorite experiences involved learning about JavaScript and ReactJs to develop and build his own UI.
 
 
-![](images/IMG_3783.jpg)
+![](https://github.com/csueastbayMichaelNguyen/CS230-Entreprenuerism-Ethics/blob/main/images/IMG_3783.jpg)
 ***Geovany Felix***
 
 Geovany is a Junior Computer Science student attending Cal State East Bay. Geovany has intermediate knowledge in languages such as C, C++, Python, Java, Assembly, and Haskell. Geovany has participated in lower level self learning algorithms in Assembly and has participated with peer programmers in developing original Hask functions to manage and organize a large amount of inputs in a database.
